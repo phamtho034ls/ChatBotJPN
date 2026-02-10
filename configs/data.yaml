@@ -1,0 +1,29 @@
+project:
+  name: jp-study-rag-bot
+
+input:
+  docs_dir: data/raw/docs
+  datasets_dir: data/raw/datasets
+
+output:
+  interim_dir: data/interim
+  processed_path: data/processed/documents.parquet
+
+# paths:
+#   raw_dir: "./data/raw"  # Sẽ đọc tất cả PDF trong thư mục này
+#   processed_dir: "./data/processed"
+
+ocr:
+  enabled: true
+  langs: "jpn"
+  dpi: 300
+  tesseract_cmd: "C:\\Program Files\\Tesseract-OCR\\tesseract.exe"
+  tessdata_dir: "C:\\PROGRA~1\\TESSER~1\\tessdata"
+  psm: 6
+  oem: 1
+
+parsing:
+  min_text_chars: 10  # Nếu extract < 10 chars -> chạy OCR
+  jp_ratio_threshold: 0.01  # Nếu JP ratio < 0.01 -> chạy OCR
+  chunk_size: 1000  # (Tùy chọn - dùng sau khi ingest)
+  chunk_overlap: 200  # (Tùy chọn - dùng sau khi ingest)

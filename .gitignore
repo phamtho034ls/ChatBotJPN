@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files
+data/raw/
+data/processed/*.parquet
+data/chroma_db/
+data/faiss_db/
+*.pdf
+*.docx
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Images (nếu không cần)
+*.png
+*.jpg
+*.jpeg
+
+# Artifacdts
+artiacts/
+# Data files - KHÔNG push lên GitHub
+data/raw/
+data/processed/*.parquet
+data/chroma_db/
+data/faiss_db/
+*.pdf
+*.docx
